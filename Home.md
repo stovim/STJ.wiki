@@ -1,7 +1,6 @@
 Welcome to the STJ wiki!
 
-## Nice to have for git config
-
+## Nice to have for .gitconfig
 [user]
 
 [core]
